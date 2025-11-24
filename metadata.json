@@ -1,0 +1,8 @@
+{
+  "name": "Swathi Friend",
+  "description": "Your all-in-one companion for wellness, language learning, and daily utility, designed with a warm Telugu-friendly aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
